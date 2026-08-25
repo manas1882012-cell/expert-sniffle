@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Space Grotesk', sans-serif;
+    background-color: #0b0813;
+    color: #e2d9f3;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Cybernetic Glowing Header */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 50px;
+    background: rgba(18, 12, 31, 0.7);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(186, 137, 186, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Sci-Fi Brand Logo */
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.headmain {
+    text-decoration: none;
+    color: #ffffff;
+    text-transform: uppercase;
+    transition: text-shadow 0.3s ease;
+}
+
+.headmain:hover {
+    text-shadow: 0 0 12px rgba(186, 137, 186, 0.8);
+}
+
+.logo .accent {
+    color: #c084fc;
+}
+
+/* Glassmorphism Navigation */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #a799c4;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 8px 18px;
+    border-radius: 20px;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+    color: #ffffff;
+    background: rgba(192, 132, 252, 0.15);
+    border-color: rgba(192, 132, 252, 0.4);
+    box-shadow: 0 0 15px rgba(192, 132, 252, 0.3);
+}
+
+/* Futuristic Hero Card */
+.hero-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 80px);
+    padding: 20px;
+    background: radial-gradient(circle at center, #1e1135 0%, #0b0813 70%);
+}
+
+.hero-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(192, 132, 252, 0.2);
+    border-radius: 16px;
+    padding: 50px 40px;
+    max-width: 850px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5),
+                inset 0 0 20px rgba(192, 132, 252, 0.05);
+}
+
+.q1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 300;
+    line-height: 1.6;
+    color: #f3e8ff;
+    text-shadow: 0 0 10px rgba(192, 132, 252, 0.3);
+}
